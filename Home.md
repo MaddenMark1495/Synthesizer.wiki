@@ -7,3 +7,5 @@ This is one of my first Java projects. The goal of this project is to gain knowl
 
 All the updates will be reported in this page. 
 
+I welcome suggestions and forking. 
+
